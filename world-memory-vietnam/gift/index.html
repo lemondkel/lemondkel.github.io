@@ -76,7 +76,7 @@
       noTitle: 'Hành trình lịch sử Việt Nam', noWho: '200 khoảnh khắc lịch sử Việt Nam trong trò xếp hình ghép 3',
       meta: 'Màn {s} · ★{st}', left: 'Nhận trong {d} ngày', expired: 'Liên kết này đã quá 7 ngày. Hãy xin bạn mình một liên kết mới.',
       openG: '☕ Nhận cà phê trong ứng dụng', openQ: '☕ Gửi cà phê trong ứng dụng', openNo: 'Mở ứng dụng',
-      install: 'Cài từ Google Play', installIos: 'Bản iPhone sắp ra mắt',
+      install: 'Cài từ Google Play', installIos: 'Tải trên App Store',
       copy: 'Sao chép liên kết', copied: 'Đã sao chép!',
       desktop: 'Hãy mở liên kết này trên điện thoại.',
       s1: 'Nếu đã có trò chơi, nút ở trên sẽ đưa cà phê thẳng vào hộp cà phê.',
@@ -91,7 +91,7 @@
       noTitle: '베트남 역사 퍼즐 여행', noWho: '3매치 퍼즐로 만나는 베트남 역사 200장면',
       meta: '스테이지 {s} · ★{st}', left: '{d}일 안에 받으세요', expired: '유효기간(7일)이 지난 링크예요. 친구에게 새 링크를 부탁해 보세요.',
       openG: '☕ 앱에서 커피 받기', openQ: '☕ 앱에서 커피 보내기', openNo: '앱 열기',
-      install: 'Google Play에서 설치하기', installIos: 'iPhone 버전은 준비 중이에요',
+      install: 'Google Play에서 설치하기', installIos: 'App Store에서 받기',
       copy: '링크 복사', copied: '복사했어요!',
       desktop: '휴대폰에서 이 링크를 열어 주세요.',
       s1: '게임이 있으면 위 버튼을 누르면 바로 커피함에 들어가요.',
@@ -106,7 +106,7 @@
       noTitle: 'A journey through Vietnamese history', noWho: '200 moments of Vietnamese history in a match-3 puzzle',
       meta: 'Stage {s} · ★{st}', left: 'Claim within {d} days', expired: 'This link is older than 7 days. Ask your friend for a new one.',
       openG: '☕ Get it in the app', openQ: '☕ Send coffee in the app', openNo: 'Open the app',
-      install: 'Get it on Google Play', installIos: 'iPhone version coming soon',
+      install: 'Get it on Google Play', installIos: 'Get it on the App Store',
       copy: 'Copy link', copied: 'Copied!',
       desktop: 'Open this link on your phone.',
       s1: 'If you have the game, the button above puts the coffee straight into your coffee box.',
@@ -170,7 +170,7 @@
     install.href = play;
   } else if (ios) {
     open.href = scheme;
-    install.removeAttribute('href'); install.classList.add('gray');
+    install.href = 'https://apps.apple.com/app/id6840832569';
   } else {
     open.classList.add('hidden');
     install.href = play;
