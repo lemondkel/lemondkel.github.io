@@ -8,3 +8,4 @@ GitHub 사용자 페이지예요. 앱 저장소(world-memory-brasil, world-memor
 - `/world-memory-indonesia/gift/` : 인도네시아판 커피 선물 링크 (원본: world-memory-indonesia/docs/gift)
 
 원본을 고치면 여기도 같이 복사해 주세요.
+- `/herbnote/` : 약초노트 고객 지원, `/herbnote/privacy.html` : 약초노트 개인정보처리방침 (Android + iOS)
