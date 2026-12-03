@@ -1,0 +1,14 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.lemondkel.worldmemory.brasil",
+      "sha256_cert_fingerprints": [
+        "49:25:E5:65:80:33:7A:F2:9D:6B:EC:01:59:13:A1:BA:6E:F6:D1:63:5A:53:C4:0C:EA:11:AF:5F:F7:11:F8:EF",
+        "B7:3F:E7:6E:E3:20:21:CD:BA:A9:33:3A:F4:D3:41:32:6F:C2:65:5F:95:FB:39:B8:01:23:8A:86:4D:DC:79:0F",
+        "64:7A:5A:7F:63:E1:F6:4C:92:83:25:06:38:FA:00:59:33:79:F0:8C:89:F7:9B:4E:89:9C:24:FA:08:68:97:D3"
+      ]
+    }
+  }
+]
