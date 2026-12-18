@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>타란모아 - 타란튤라 샵 가격 모아보기</title>
+<meta name="description" content="여러 타란튤라 샵의 분양 가격과 입고 소식을 매일 모아 보여드려요. 유체·아성체 시세 그래프와 입고 알림까지 무료.">
+<meta property="og:title" content="타란모아 - 타란튤라 샵 가격 모아보기">
+<meta property="og:description" content="샵마다 돌아다니지 말고, 타란튤라 분양가를 한 번에 비교하세요.">
+<meta property="og:image" content="https://lemondkel.github.io/taranmoa/og.jpg">
+<meta property="og:url" content="https://lemondkel.github.io/taranmoa/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.png">
+<style>
+  body{margin:0;font-family:-apple-system,system-ui,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;background:#131921;color:#fff;
+       min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;box-sizing:border-box}
+  img{width:96px;height:96px;border-radius:22px}
+  h1{font-size:1.4rem;margin:16px 0 4px}
+  p{color:#c9d1d9;margin:0 0 24px}
+  a.btn{display:block;width:260px;margin:8px auto;padding:14px 0;border-radius:12px;background:#febd69;color:#131921;font-weight:700;text-decoration:none}
+  a.btn.alt{background:#232f3e;color:#fff;border:1px solid #3a4553}
+</style>
+</head>
+<body>
+<img src="icon.png" alt="타란모아">
+<h1>타란모아</h1>
+<p>타란튤라 샵 가격 모아보기</p>
+<a class="btn" id="play" href="https://play.google.com/store/apps/details?id=com.lemondkel.taranmoa">Google Play에서 받기</a>
+<a class="btn alt" id="ios" href="https://apps.apple.com/kr/app/id6845008253">App Store에서 받기</a>
+<script>
+  // One link for every phone: send Android to Google Play and iPhone/iPad to the App Store.
+  (function () {
+    var ua = navigator.userAgent || "";
+    var ios = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+    var android = /Android/i.test(ua);
+    if (android) location.replace(document.getElementById("play").href);
+    else if (ios) location.replace(document.getElementById("ios").href);
+  })();
+</script>
+</body>
+</html>
