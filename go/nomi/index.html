@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>노미 - 내 폰을 먹고 크는 펫</title>
+<meta name="description" content="쓰는 앱이 밥이 되는 3D 펫 키우기">
+<meta property="og:title" content="노미 - 내 폰을 먹고 크는 펫">
+<meta property="og:description" content="쓰는 앱이 밥이 되는 3D 펫 키우기">
+<meta property="og:url" content="https://lemondkel.github.io/go/nomi/">
+<meta property="og:type" content="website">
+<style>
+  body{margin:0;font-family:-apple-system,system-ui,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;background:#f4f5f7;color:#191f28;
+       min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;box-sizing:border-box}
+  h1{font-size:1.35rem;margin:0 0 6px} p{color:#4e5968;margin:0 0 24px}
+  a.btn{display:block;width:260px;margin:8px auto;padding:14px 0;border-radius:12px;background:#3182f6;color:#fff;font-weight:700;text-decoration:none}
+  a.btn.alt{background:#fff;color:#191f28;border:1px solid #d1d6db}
+</style>
+</head>
+<body>
+<h1>노미 - 내 폰을 먹고 크는 펫</h1>
+<p>쓰는 앱이 밥이 되는 3D 펫 키우기</p>
+<a class="btn" id="play" href="https://play.google.com/store/apps/details?id=com.lemondkel.nomi">Google Play에서 받기</a>
+<a class="btn alt" id="ios" href="https://apps.apple.com/kr/app/id6845038301">App Store에서 받기</a>
+<script>
+  // One link for every phone: Android goes to Google Play, iPhone/iPad to the App Store.
+  (function () {
+    var ua = navigator.userAgent || "";
+    var ios = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+    if (/Android/i.test(ua)) location.replace(document.getElementById("play").href);
+    else if (ios) location.replace(document.getElementById("ios").href);
+  })();
+</script>
+</body>
+</html>
