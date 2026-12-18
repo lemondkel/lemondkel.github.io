@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>가리고 - 서류 사진 가림</title>
+<meta name="description" content="서류 사진 속 개인정보를 가려요">
+<meta property="og:title" content="가리고 - 서류 사진 가림">
+<meta property="og:description" content="서류 사진 속 개인정보를 가려요">
+<meta property="og:url" content="https://lemondkel.github.io/go/garigo/">
+<meta property="og:type" content="website">
+<style>
+  body{margin:0;font-family:-apple-system,system-ui,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;background:#f4f5f7;color:#191f28;
+       min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;box-sizing:border-box}
+  h1{font-size:1.35rem;margin:0 0 6px} p{color:#4e5968;margin:0 0 24px}
+  a.btn{display:block;width:260px;margin:8px auto;padding:14px 0;border-radius:12px;background:#3182f6;color:#fff;font-weight:700;text-decoration:none}
+  a.btn.alt{background:#fff;color:#191f28;border:1px solid #d1d6db}
+</style>
+</head>
+<body>
+<h1>가리고 - 서류 사진 가림</h1>
+<p>서류 사진 속 개인정보를 가려요</p>
+<a class="btn" id="play" href="https://play.google.com/store/apps/details?id=com.lemondkel.garigo">Google Play에서 받기</a>
+<p id="ios-note" style="margin-top:12px;font-size:.9rem">iPhone 버전은 준비 중이에요. 지금은 Android에서 쓸 수 있어요.</p>
+<script>
+  // Android only for now: Android goes to Google Play, other phones see the note.
+  (function () {
+    var ua = navigator.userAgent || "";
+    var ios = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+    if (/Android/i.test(ua)) location.replace(document.getElementById("play").href);
+  })();
+</script>
+</body>
+</html>
