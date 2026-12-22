@@ -1,0 +1,96 @@
+#!/usr/bin/env python3
+"""tools/apps.json 하나로 앱 링크 파일을 다시 만든다.  python3 tools/build_links.py
+
+- .well-known/assetlinks.json              Android App Links (sha256 이 있는 앱만)
+- .well-known/apple-app-site-association   iOS Universal Links (ios 번들이 있는 앱만)
+- go/<slug>/index.html                     managed: true 인 앱의 링크 페이지
+
+paths 를 안 적으면 그 앱의 링크는 /go/<slug>/ 아래만 연결된다.
+"""
+import json
+from html import escape
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+SITE = "https://lemondkel.github.io"
+CFG = json.loads((ROOT / "tools/apps.json").read_text(encoding="utf-8"))
+
+PAGE = """<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{name}</title>
+<meta name="description" content="{tagline}">
+<meta property="og:title" content="{name}">
+<meta property="og:description" content="{tagline}">
+<meta property="og:url" content="{url}">
+<meta property="og:type" content="website">
+<style>
+  body{{margin:0;font-family:-apple-system,system-ui,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;background:#f4f5f7;color:#191f28;
+       min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;box-sizing:border-box;word-break:keep-all}}
+  h1{{font-size:1.35rem;margin:0 0 6px}} p{{color:#4e5968;margin:0 0 24px}}
+  a.btn{{display:block;width:260px;margin:8px auto;padding:14px 0;border-radius:12px;background:#3182f6;color:#fff;font-weight:700;text-decoration:none}}
+  a.btn.alt{{background:#fff;color:#191f28;border:1px solid #d1d6db}}
+</style>
+</head>
+<body>
+<h1>{name}</h1>
+<p>{tagline}</p>
+{body}
+</body>
+</html>
+"""
+
+# One link for every phone. An installed app opens before this page loads, so this only runs without the app.
+SCRIPT = """<script>
+  (function () {
+    var ua = navigator.userAgent || "";
+    var ios = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+    var a = document.getElementById(/Android/i.test(ua) ? "play" : ios ? "ios" : "");
+    if (a) location.replace(a.href);
+  })();
+</script>"""
+
+
+def page(a):
+    rows = []
+    if a["play"]:
+        rows.append(f'<a class="btn" id="play" href="https://play.google.com/store/apps/details?id={a["android"]}">Google Play에서 받기</a>')
+    if a["appstore"]:
+        rows.append(f'<a class="btn alt" id="ios" href="https://apps.apple.com/kr/app/id{a["appstore"]}">App Store에서 받기</a>')
+    if not rows:
+        rows = ["<p>출시를 준비하고 있어요. 스토어에 올라가면 이 링크에서 바로 받을 수 있어요.</p>"]
+    elif len(rows) == 1:
+        rows.append(f"<p>{'iPhone' if a['play'] else 'Android'}용은 준비하고 있어요.</p>")
+    body = "\n".join(rows + ([SCRIPT] if a["play"] or a["appstore"] else []))
+    return PAGE.format(name=escape(a["name"]), tagline=escape(a["tagline"]), url=f"{SITE}/go/{a['slug']}/", body=body)
+
+
+def dump(path, data):
+    path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
+def main():
+    apps = CFG["apps"]
+    for key in ("slug", "android", "ios"):
+        vals = [a[key] for a in apps if a.get(key)]
+        assert len(vals) == len(set(vals)), f"{key} 중복"
+    assert all(len(f) == 95 for a in apps for f in a["sha256"]), "지문 형식"
+    dump(ROOT / ".well-known/assetlinks.json", [
+        {"relation": ["delegate_permission/common.handle_all_urls"],
+         "target": {"namespace": "android_app", "package_name": a["android"], "sha256_cert_fingerprints": a["sha256"]}}
+        for a in apps if a.get("android") and a["sha256"]])
+    dump(ROOT / ".well-known/apple-app-site-association", {"applinks": {"details": [
+        {"appIDs": [f"{CFG['team']}.{a['ios']}"],
+         "components": [{"/": p} for p in a.get("paths", [f"/go/{a['slug']}/*"])]}
+        for a in apps if a.get("ios")]}})
+    for a in apps:
+        if a.get("managed"):
+            d = ROOT / "go" / a["slug"]
+            d.mkdir(parents=True, exist_ok=True)
+            (d / "index.html").write_text(page(a), encoding="utf-8")
+
+
+if __name__ == "__main__":
+    main()

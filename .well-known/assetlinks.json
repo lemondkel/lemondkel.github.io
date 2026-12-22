@@ -1,6 +1,104 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.lemondkel.blackcat",
+      "sha256_cert_fingerprints": [
+        "22:3C:08:EC:2F:01:53:AB:21:02:1D:89:90:06:86:C3:C7:03:62:B1:F4:FD:17:FC:F1:A4:14:2C:B0:51:E0:6C"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.lemondkel.buildupse",
+      "sha256_cert_fingerprints": [
+        "30:60:48:5F:8A:19:66:C1:80:63:9C:A4:0B:11:B2:87:DD:9B:D7:FF:00:04:80:D8:75:AE:05:66:0B:DE:B8:E3"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.lemondkel.hankan",
+      "sha256_cert_fingerprints": [
+        "40:B7:85:80:D1:41:84:A2:27:B5:18:FB:1D:C7:C3:4A:15:FB:24:EA:B4:79:BA:B6:D5:C2:51:71:06:E9:04:53"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.lemondkel.promptmart",
+      "sha256_cert_fingerprints": [
+        "1C:AA:AC:F5:D1:A0:A1:72:8D:4D:28:D1:4D:94:C7:9E:4C:FC:0F:3A:C4:8C:64:62:16:E7:82:CA:B4:F2:8B:22"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.lemonfree.herbnote",
+      "sha256_cert_fingerprints": [
+        "11:C2:10:6C:7C:1E:AF:EF:93:58:1D:14:06:45:AE:F1:59:F4:B7:97:8A:8B:9E:AF:A0:4B:01:F4:6C:2C:93:70"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.lemondkel.lanekeep",
+      "sha256_cert_fingerprints": [
+        "27:7D:3C:DB:61:8A:4A:0E:D7:3A:3E:C8:DC:23:50:17:5E:01:C9:C1:2F:48:62:4C:01:D6:6A:C7:C2:A4:92:A7"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.lemondkel.nomi",
+      "sha256_cert_fingerprints": [
+        "45:34:4A:CB:69:88:5D:4D:AE:7F:06:06:67:D7:0E:EE:0E:5D:F8:CB:CD:9D:68:D3:D6:C5:DB:DB:62:B5:01:F5"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "kr.lemondkel.suwon_altteul_map",
+      "sha256_cert_fingerprints": [
+        "DF:34:28:40:91:92:07:53:35:B7:57:04:F3:16:B4:FB:71:45:40:2A:17:FA:94:78:79:BA:2D:22:42:99:C2:2B"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "com.lemondkel.worldmemory.brasil",
@@ -8,6 +106,30 @@
         "49:25:E5:65:80:33:7A:F2:9D:6B:EC:01:59:13:A1:BA:6E:F6:D1:63:5A:53:C4:0C:EA:11:AF:5F:F7:11:F8:EF",
         "B7:3F:E7:6E:E3:20:21:CD:BA:A9:33:3A:F4:D3:41:32:6F:C2:65:5F:95:FB:39:B8:01:23:8A:86:4D:DC:79:0F",
         "64:7A:5A:7F:63:E1:F6:4C:92:83:25:06:38:FA:00:59:33:79:F0:8C:89:F7:9B:4E:89:9C:24:FA:08:68:97:D3"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.lemondkel.worldmemory.indonesia",
+      "sha256_cert_fingerprints": [
+        "9E:63:E4:37:4B:62:C8:1D:2A:53:25:D8:79:88:28:BC:2B:42:60:49:59:0B:0E:F8:60:9C:24:41:24:30:1C:55"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.lemondkel.worldmemory.vietnam",
+      "sha256_cert_fingerprints": [
+        "02:DC:9D:34:08:57:33:A0:6E:FA:1F:AD:AB:F3:A1:96:3A:E2:55:B1:34:82:15:42:97:65:59:3E:96:FB:32:0D"
       ]
     }
   }
