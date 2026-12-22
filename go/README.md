@@ -15,5 +15,6 @@
 | 통학카드 - 아이 하루 아파트 비교 | https://lemondkel.github.io/go/tonghakcard/ |
 | 프라이어 - 선행연구 찾기 | https://lemondkel.github.io/go/prior/ |
 | Monster World - 몬스터 클랜 | https://lemondkel.github.io/go/monster-world/ |
+| 이다도시 | https://lemondkel.github.io/go/idadosi/ |
 | 가리고 - 서류 사진 가림 (Android만) | https://lemondkel.github.io/go/garigo/ |
 | 타란모아 - 타란튤라 샵 가격 모아보기 | https://lemondkel.github.io/taranmoa/ |
