@@ -1,0 +1,285 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "X6JYAFTRMY.com.lemondkel.blackcat"
+        ],
+        "components": [
+          {
+            "/": "/go/blackcat/*"
+          }
+        ]
+      },
+      {
+        "appIDs": [
+          "X6JYAFTRMY.com.lemondkel.buildupse"
+        ],
+        "components": [
+          {
+            "/": "/go/buildup-se/*"
+          }
+        ]
+      },
+      {
+        "appIDs": [
+          "X6JYAFTRMY.com.lemondkel.aipick"
+        ],
+        "components": [
+          {
+            "/": "/go/ai-pick/*"
+          }
+        ]
+      },
+      {
+        "appIDs": [
+          "X6JYAFTRMY.com.lemondkel.hankan"
+        ],
+        "components": [
+          {
+            "/": "/go/hankan/*"
+          }
+        ]
+      },
+      {
+        "appIDs": [
+          "X6JYAFTRMY.com.lemondkel.promptmart"
+        ],
+        "components": [
+          {
+            "/": "/go/prompt-mart/*"
+          }
+        ]
+      },
+      {
+        "appIDs": [
+          "X6JYAFTRMY.com.lemondkel.wifesunny"
+        ],
+        "components": [
+          {
+            "/": "/go/wifesunny/*"
+          }
+        ]
+      },
+      {
+        "appIDs": [
+          "X6JYAFTRMY.com.lemondkel.natneunbeop"
+        ],
+        "components": [
+          {
+            "/": "/go/natneunbeop/*"
+          }
+        ]
+      },
+      {
+        "appIDs": [
+          "X6JYAFTRMY.com.lemondkel.nyangsucheop"
+        ],
+        "components": [
+          {
+            "/": "/go/nyangsucheop/*"
+          }
+        ]
+      },
+      {
+        "appIDs": [
+          "X6JYAFTRMY.com.lemondkel.matsu"
+        ],
+        "components": [
+          {
+            "/": "/go/matsu/*"
+          }
+        ]
+      },
+      {
+        "appIDs": [
+          "X6JYAFTRMY.com.lemondkel.taranamsu"
+        ],
+        "components": [
+          {
+            "/": "/go/taranamsu/*"
+          }
+        ]
+      },
+      {
+        "appIDs": [
+          "X6JYAFTRMY.com.lemondkel.gaindeal"
+        ],
+        "components": [
+          {
+            "/": "/go/gaindeal/*"
+          }
+        ]
+      },
+      {
+        "appIDs": [
+          "X6JYAFTRMY.com.lemondkel.alyaksurvive"
+        ],
+        "components": [
+          {
+            "/": "/go/alyak-survive/*"
+          }
+        ]
+      },
+      {
+        "appIDs": [
+          "X6JYAFTRMY.com.lemondkel.diceroyale"
+        ],
+        "components": [
+          {
+            "/": "/go/dice-royale/*"
+          }
+        ]
+      },
+      {
+        "appIDs": [
+          "X6JYAFTRMY.com.lemondkel.garigo"
+        ],
+        "components": [
+          {
+            "/": "/go/garigo/*"
+          }
+        ]
+      },
+      {
+        "appIDs": [
+          "X6JYAFTRMY.com.lemonfree.herbnote"
+        ],
+        "components": [
+          {
+            "/": "/go/herbnote/*"
+          }
+        ]
+      },
+      {
+        "appIDs": [
+          "X6JYAFTRMY.com.lemondkel.lanekeep"
+        ],
+        "components": [
+          {
+            "/": "/go/idadosi/*"
+          }
+        ]
+      },
+      {
+        "appIDs": [
+          "X6JYAFTRMY.kr.jaegaebalgak.app"
+        ],
+        "components": [
+          {
+            "/": "/go/jaegaebalgak/*"
+          }
+        ]
+      },
+      {
+        "appIDs": [
+          "X6JYAFTRMY.com.lemondkel.monsterclan"
+        ],
+        "components": [
+          {
+            "/": "/go/monster-world/*"
+          }
+        ]
+      },
+      {
+        "appIDs": [
+          "X6JYAFTRMY.com.lemondkel.nomi"
+        ],
+        "components": [
+          {
+            "/": "/go/nomi/*"
+          }
+        ]
+      },
+      {
+        "appIDs": [
+          "X6JYAFTRMY.com.lemondkel.prior"
+        ],
+        "components": [
+          {
+            "/": "/go/prior/*"
+          }
+        ]
+      },
+      {
+        "appIDs": [
+          "X6JYAFTRMY.kr.lemondkel.suwonAltteulMap"
+        ],
+        "components": [
+          {
+            "/": "/go/suwon-altteul-map/*"
+          }
+        ]
+      },
+      {
+        "appIDs": [
+          "X6JYAFTRMY.com.lemondkel.tonghakcard"
+        ],
+        "components": [
+          {
+            "/": "/go/tonghakcard/*"
+          }
+        ]
+      },
+      {
+        "appIDs": [
+          "X6JYAFTRMY.com.lemondkel.worldmemory.brasil"
+        ],
+        "components": [
+          {
+            "/": "/go/world-memory-brasil/*"
+          },
+          {
+            "/": "/world-memory-brasil/gift/*"
+          }
+        ]
+      },
+      {
+        "appIDs": [
+          "X6JYAFTRMY.com.lemondkel.worldmemory.indonesia"
+        ],
+        "components": [
+          {
+            "/": "/go/world-memory-indonesia/*"
+          },
+          {
+            "/": "/world-memory-indonesia/gift/*"
+          }
+        ]
+      },
+      {
+        "appIDs": [
+          "X6JYAFTRMY.com.lemondkel.worldmemory.vietnam"
+        ],
+        "components": [
+          {
+            "/": "/go/world-memory-vietnam/*"
+          },
+          {
+            "/": "/world-memory-vietnam/gift/*"
+          }
+        ]
+      },
+      {
+        "appIDs": [
+          "X6JYAFTRMY.com.lemondkel.yellowtapecity"
+        ],
+        "components": [
+          {
+            "/": "/go/yellow-tape-city/*"
+          }
+        ]
+      },
+      {
+        "appIDs": [
+          "X6JYAFTRMY.com.lemondkel.taranmoa"
+        ],
+        "components": [
+          {
+            "/": "/taranmoa/*"
+          }
+        ]
+      }
+    ]
+  }
+}

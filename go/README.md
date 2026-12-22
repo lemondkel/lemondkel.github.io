@@ -18,3 +18,39 @@
 | 이다도시 | https://lemondkel.github.io/go/idadosi/ |
 | 가리고 - 서류 사진 가림 (Android만) | https://lemondkel.github.io/go/garigo/ |
 | 타란모아 - 타란튤라 샵 가격 모아보기 | https://lemondkel.github.io/taranmoa/ |
+
+## 준비 중인 앱
+
+`tools/apps.json` 에서 `play` 를 `true` 로, `appstore` 를 App Store 숫자 ID 로 바꾸고 `python3 tools/build_links.py` 를 돌리면 스토어 버튼과 자동 이동이 켜져요.
+
+| 앱 | 링크 |
+|---|---|
+| 까망 - 검정고양이의 모든 것 | https://lemondkel.github.io/go/blackcat/ |
+| 빌드업 SE: 소프트웨어공학 학습 | https://lemondkel.github.io/go/buildup-se/ |
+| AI 뭐쓰지: 할 일별 AI 추천 | https://lemondkel.github.io/go/ai-pick/ |
+| 한칸수학 - 초중고 수학 문제 풀이 | https://lemondkel.github.io/go/hankan/ |
+| 프롬프트 편의점: AI 프롬프트 추천 | https://lemondkel.github.io/go/prompt-mart/ |
+| 오늘도 맑음 - 와이프 기분 좋게 하기 | https://lemondkel.github.io/go/wifesunny/ |
+| 낫는법 - 질병별 회복·예방 백과사전 | https://lemondkel.github.io/go/natneunbeop/ |
+| 냥수첩 | https://lemondkel.github.io/go/nyangsucheop/ |
+| 맞수 - 기업 대 기업 비교 | https://lemondkel.github.io/go/matsu/ |
+| 타란암수 | https://lemondkel.github.io/go/taranamsu/ |
+| 득근딜 | https://lemondkel.github.io/go/gaindeal/ |
+
+# 딥링크 (앱이 깔려 있으면 앱이 바로 열리게)
+
+`.well-known/assetlinks.json`(Android)과 `.well-known/apple-app-site-association`(iOS)은 `tools/apps.json` 에서 만들어요. 직접 고치지 말고 `python3 tools/build_links.py` 를 돌려 주세요.
+웹 쪽만으로는 앱이 열리지 않아요. 앱에도 아래 설정이 들어간 버전이 나가야 해요. `SLUG` 는 앱마다 다른 이름이에요.
+
+- Android `AndroidManifest.xml` 의 첫 화면 액티비티:
+  ```xml
+  <intent-filter android:autoVerify="true">
+    <action android:name="android.intent.action.VIEW" />
+    <category android:name="android.intent.category.DEFAULT" />
+    <category android:name="android.intent.category.BROWSABLE" />
+    <data android:scheme="https" android:host="lemondkel.github.io" android:pathPrefix="/go/SLUG/" />
+  </intent-filter>
+  ```
+- iOS: App ID 의 Associated Domains 기능을 켜고 entitlements 에 `com.apple.developer.associated-domains` = `applinks:lemondkel.github.io`.
+- 특정 화면을 열 때는 `https://lemondkel.github.io/go/SLUG/?to=화면이름` 을 써요. GitHub Pages 는 없는 하위 경로에 404 를 주기 때문이에요. 앱은 아는 `to` 값만 열고 나머지는 첫 화면을 열어요.
+- Android 의 `sha256` 은 업로드 키가 아니라 Play 앱 서명 키 지문이에요. 비어 있는 앱은 `assetlinks.json` 에 들어가지 않아요.
