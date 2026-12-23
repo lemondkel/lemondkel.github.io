@@ -113,6 +113,26 @@
       },
       {
         "appIDs": [
+          "X6JYAFTRMY.com.lemondkel.justzip"
+        ],
+        "components": [
+          {
+            "/": "/go/just-zip/*"
+          }
+        ]
+      },
+      {
+        "appIDs": [
+          "X6JYAFTRMY.com.lemondkel.hanpan"
+        ],
+        "components": [
+          {
+            "/": "/go/hanpan/*"
+          }
+        ]
+      },
+      {
+        "appIDs": [
           "X6JYAFTRMY.com.lemondkel.alyaksurvive"
         ],
         "components": [

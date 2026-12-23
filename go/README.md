@@ -17,6 +17,7 @@
 | Monster World - 몬스터 클랜 | https://lemondkel.github.io/go/monster-world/ |
 | 이다도시 | https://lemondkel.github.io/go/idadosi/ |
 | 가리고 - 서류 사진 가림 (Android만) | https://lemondkel.github.io/go/garigo/ |
+| 프롬프트 편의점: AI 프롬프트 추천 | https://lemondkel.github.io/go/prompt-mart/ |
 | 타란모아 - 타란튤라 샵 가격 모아보기 | https://lemondkel.github.io/taranmoa/ |
 
 ## 준비 중인 앱
@@ -29,13 +30,14 @@
 | 빌드업 SE: 소프트웨어공학 학습 | https://lemondkel.github.io/go/buildup-se/ |
 | AI 뭐쓰지: 할 일별 AI 추천 | https://lemondkel.github.io/go/ai-pick/ |
 | 한칸수학 - 초중고 수학 문제 풀이 | https://lemondkel.github.io/go/hankan/ |
-| 프롬프트 편의점: AI 프롬프트 추천 | https://lemondkel.github.io/go/prompt-mart/ |
 | 오늘도 맑음 - 와이프 기분 좋게 하기 | https://lemondkel.github.io/go/wifesunny/ |
 | 낫는법 - 질병별 회복·예방 백과사전 | https://lemondkel.github.io/go/natneunbeop/ |
 | 냥수첩 | https://lemondkel.github.io/go/nyangsucheop/ |
 | 맞수 - 기업 대 기업 비교 | https://lemondkel.github.io/go/matsu/ |
 | 타란암수 | https://lemondkel.github.io/go/taranamsu/ |
 | 득근딜 | https://lemondkel.github.io/go/gaindeal/ |
+| 그냥 압축 - 광고 없는 압축 앱 | https://lemondkel.github.io/go/just-zip/ |
+| 모여라 한판 | https://lemondkel.github.io/go/hanpan/ |
 
 # 딥링크 (앱이 깔려 있으면 앱이 바로 열리게)
 
