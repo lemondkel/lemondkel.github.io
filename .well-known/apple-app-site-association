@@ -123,6 +123,16 @@
       },
       {
         "appIDs": [
+          "X6JYAFTRMY.com.lemondkel.justpdf"
+        ],
+        "components": [
+          {
+            "/": "/go/just-pdf/*"
+          }
+        ]
+      },
+      {
+        "appIDs": [
           "X6JYAFTRMY.com.lemondkel.hanpan"
         ],
         "components": [

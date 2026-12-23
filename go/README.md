@@ -37,6 +37,7 @@
 | 타란암수 | https://lemondkel.github.io/go/taranamsu/ |
 | 득근딜 | https://lemondkel.github.io/go/gaindeal/ |
 | 그냥 압축 - 광고 없는 압축 앱 | https://lemondkel.github.io/go/just-zip/ |
+| 그냥 PDF - 광고 없는 PDF 리더 | https://lemondkel.github.io/go/just-pdf/ |
 | 모여라 한판 | https://lemondkel.github.io/go/hanpan/ |
 
 # 딥링크 (앱이 깔려 있으면 앱이 바로 열리게)
