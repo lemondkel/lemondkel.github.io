@@ -20,6 +20,15 @@
 <body>
 <h1>AI 뭐쓰지: 할 일별 AI 추천</h1>
 <p>이 일은 어떤 AI에 맡길까? 나이와 직업에 맞춰 골라 드려요</p>
-<p>출시를 준비하고 있어요. 스토어에 올라가면 이 링크에서 바로 받을 수 있어요.</p>
+<a class="btn" id="play" href="https://play.google.com/store/apps/details?id=com.lemondkel.aipick">Google Play에서 받기</a>
+<p>iPhone용은 준비하고 있어요.</p>
+<script>
+  (function () {
+    var ua = navigator.userAgent || "";
+    var ios = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+    var a = document.getElementById(/Android/i.test(ua) ? "play" : ios ? "ios" : "");
+    if (a) location.replace(a.href);
+  })();
+</script>
 </body>
 </html>
