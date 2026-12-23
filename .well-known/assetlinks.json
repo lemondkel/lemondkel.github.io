@@ -139,6 +139,18 @@
     ],
     "target": {
       "namespace": "android_app",
+      "package_name": "com.lemondkel.justzip",
+      "sha256_cert_fingerprints": [
+        "37:58:1D:A2:32:0B:D2:ED:76:5A:6C:39:18:6B:11:2D:CD:01:8C:E1:D4:C4:09:22:7B:AA:37:6D:A5:A8:5E:D5"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
       "package_name": "com.lemondkel.justpdf",
       "sha256_cert_fingerprints": [
         "40:12:46:9F:73:F0:31:6E:DA:55:D9:35:35:52:05:FC:1A:1B:18:3D:51:85:6C:17:E1:A1:F4:4F:4E:20:19:92"
