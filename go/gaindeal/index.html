@@ -20,6 +20,15 @@
 <body>
 <h1>득근딜</h1>
 <p>배송비까지 더한 단백질 1g당 진짜 값</p>
-<p>출시를 준비하고 있어요. 스토어에 올라가면 이 링크에서 바로 받을 수 있어요.</p>
+<a class="btn" id="play" href="https://play.google.com/store/apps/details?id=com.lemondkel.gaindeal">Google Play에서 받기</a>
+<p>iPhone용은 준비하고 있어요.</p>
+<script>
+  (function () {
+    var ua = navigator.userAgent || "";
+    var ios = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+    var a = document.getElementById(/Android/i.test(ua) ? "play" : ios ? "ios" : "");
+    if (a) location.replace(a.href);
+  })();
+</script>
 </body>
 </html>
