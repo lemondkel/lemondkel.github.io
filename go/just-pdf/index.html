@@ -20,6 +20,15 @@
 <body>
 <h1>그냥 PDF - 광고 없는 PDF 리더</h1>
 <p>광고 없이 PDF를 보고, 줄이고, 다른 형식으로 저장해요</p>
-<p>출시를 준비하고 있어요. 스토어에 올라가면 이 링크에서 바로 받을 수 있어요.</p>
+<a class="btn alt" id="ios" href="https://apps.apple.com/kr/app/id6851146806">App Store에서 받기</a>
+<p>Android용은 준비하고 있어요.</p>
+<script>
+  (function () {
+    var ua = navigator.userAgent || "";
+    var ios = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+    var a = document.getElementById(/Android/i.test(ua) ? "play" : ios ? "ios" : "");
+    if (a) location.replace(a.href);
+  })();
+</script>
 </body>
 </html>
