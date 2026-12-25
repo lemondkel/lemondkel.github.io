@@ -35,6 +35,7 @@
 | 냥수첩 | https://lemondkel.github.io/go/nyangsucheop/ |
 | 맞수 - 기업 대 기업 비교 | https://lemondkel.github.io/go/matsu/ |
 | 타란암수 | https://lemondkel.github.io/go/taranamsu/ |
+| 타란수첩 | https://lemondkel.github.io/go/taransucheop/ |
 | 득근딜 | https://lemondkel.github.io/go/gaindeal/ |
 | 그냥 압축 - 광고 없는 압축 앱 | https://lemondkel.github.io/go/just-zip/ |
 | 그냥 PDF - 광고 없는 PDF 리더 | https://lemondkel.github.io/go/just-pdf/ |
