@@ -20,6 +20,15 @@
 <body>
 <h1>한칸수학 - 초중고 수학 문제 풀이</h1>
 <p>수학 전 과정을 한 칸씩 풀어 칠해요</p>
-<p>출시를 준비하고 있어요. 스토어에 올라가면 이 링크에서 바로 받을 수 있어요.</p>
+<a class="btn" id="play" href="https://play.google.com/store/apps/details?id=com.lemondkel.hankan">Google Play에서 받기</a>
+<p>iPhone용은 준비하고 있어요.</p>
+<script>
+  (function () {
+    var ua = navigator.userAgent || "";
+    var ios = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+    var a = document.getElementById(/Android/i.test(ua) ? "play" : ios ? "ios" : "");
+    if (a) location.replace(a.href);
+  })();
+</script>
 </body>
 </html>
