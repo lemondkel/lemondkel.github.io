@@ -31,6 +31,6 @@
     {"slug": "world-memory-indonesia", "name": "월드 메모리: 누산타라의 기억", "android": "com.lemondkel.worldmemory.indonesia", "ios": "com.lemondkel.worldmemory.indonesia", "sha256": ["9E:63:E4:37:4B:62:C8:1D:2A:53:25:D8:79:88:28:BC:2B:42:60:49:59:0B:0E:F8:60:9C:24:41:24:30:1C:55"], "paths": ["/go/world-memory-indonesia/*", "/world-memory-indonesia/gift/*"]},
     {"slug": "world-memory-vietnam", "name": "월드 메모리: 베트남의 기억", "android": "com.lemondkel.worldmemory.vietnam", "ios": "com.lemondkel.worldmemory.vietnam", "sha256": ["02:DC:9D:34:08:57:33:A0:6E:FA:1F:AD:AB:F3:A1:96:3A:E2:55:B1:34:82:15:42:97:65:59:3E:96:FB:32:0D"], "paths": ["/go/world-memory-vietnam/*", "/world-memory-vietnam/gift/*"]},
     {"slug": "yellow-tape-city", "name": "Yellow Tape City: 재즈힙합 비트", "android": "com.lemondkel.yellowtapecity", "ios": "com.lemondkel.yellowtapecity", "sha256": []},
-    {"slug": "taranmoa", "name": "타란모아 - 타란튤라 샵 가격 모아보기", "android": "com.lemondkel.taranmoa", "ios": "com.lemondkel.taranmoa", "sha256": [], "paths": ["/taranmoa/*"]}
+    {"slug": "taranmoa", "name": "타란모아 - 타란튤라 샵 가격 모아보기", "android": "com.lemondkel.taranmoa", "ios": "com.lemondkel.taranmoa", "sha256": ["28:6F:1C:0F:18:E9:08:35:44:33:EF:24:76:39:C6:8B:9E:EB:18:9F:DA:8E:D8:6B:C2:E2:57:E1:AF:0B:E3:3F", "4D:5C:F9:58:C5:91:F9:FB:77:7E:8C:0F:4E:26:5B:35:47:C0:A7:7C:BF:EF:87:32:F8:60:16:B3:28:C3:5E:90", "0C:B0:57:2D:07:E8:77:CD:75:F9:E3:07:CE:98:30:7C:2D:AD:B9:56:20:96:69:5A:B7:6B:10:4F:B4:FA:AC:4A"], "paths": ["/taranmoa/*"]}
   ]
 }
