@@ -127,6 +127,20 @@
     ],
     "target": {
       "namespace": "android_app",
+      "package_name": "com.lemondkel.taransucheop",
+      "sha256_cert_fingerprints": [
+        "BC:45:60:29:30:B0:DC:AA:6F:8B:E0:21:99:2D:AE:70:B6:BE:8A:4E:28:45:D3:EA:49:B2:8A:C7:A4:43:E2:37",
+        "60:FC:DB:1D:E4:2A:96:AF:23:2B:4F:7F:B3:08:36:37:57:A3:3D:77:08:10:A3:ED:EA:9C:0A:71:C7:02:82:98",
+        "42:4A:9F:E4:30:B6:E2:70:72:FC:99:D6:A0:9F:93:98:DF:C4:64:81:37:B4:A7:8B:CB:D4:59:41:6C:C3:EC:CC"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
       "package_name": "com.lemondkel.gaindeal",
       "sha256_cert_fingerprints": [
         "54:0A:DE:1A:F5:EA:4E:9D:ED:54:A3:EA:CE:F9:CA:A8:23:76:97:C2:53:EF:0A:FB:C5:12:51:4C:76:4E:FC:BE"

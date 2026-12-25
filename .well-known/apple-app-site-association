@@ -103,6 +103,16 @@
       },
       {
         "appIDs": [
+          "X6JYAFTRMY.com.lemondkel.taransucheop"
+        ],
+        "components": [
+          {
+            "/": "/go/taransucheop/*"
+          }
+        ]
+      },
+      {
+        "appIDs": [
           "X6JYAFTRMY.com.lemondkel.gaindeal"
         ],
         "components": [
