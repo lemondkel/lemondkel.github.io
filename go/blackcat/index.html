@@ -20,6 +20,36 @@
 <body>
 <h1>까망 - 검정고양이의 모든 것</h1>
 <p>까만 털이 살아나는 사진관과 검정고양이 백과</p>
-<p>출시를 준비하고 있어요. 스토어에 올라가면 이 링크에서 바로 받을 수 있어요.</p>
+<style>.btn[hidden]{display:none!important}</style>
+<section id="invite" hidden>
+<p><b>함께 돌보기 초대를 받았어요</b><br>앱을 설치한 뒤 이 링크를 다시 열어 주세요.</p>
+<a class="btn" id="open" href="#">앱에서 열기</a>
+<a class="btn alt" id="copy" href="#">초대 링크 복사하기</a>
+<p>앱이 열리지 않으면 링크를 복사해서 앱의 함께 돌보기에 붙여 넣어 주세요.</p>
+</section>
+<script>
+  if (/^#[0-9a-f]{64}\.[\w-]{24}\.[\w-]{43}$/.test(location.hash)) (function () {
+    window.hasInvite = true;
+    var $ = function (id) { return document.getElementById(id); }, ua = navigator.userAgent || "";
+    $("invite").hidden = false;
+    if (/Android/i.test(ua)) $("open").href = "intent://" + location.host + location.pathname + location.search + location.hash + "#Intent;scheme=https;package=com.lemondkel.blackcat;end";
+    else $("open").hidden = true;
+    $("copy").onclick = function (e) {
+      e.preventDefault();
+      var t = document.createElement("textarea"); t.value = location.href; document.body.appendChild(t); t.select(); t.setSelectionRange(0, 9999);
+      var ok = document.execCommand("copy"); t.remove(); $("copy").textContent = ok ? "복사했어요" : "주소창의 링크를 복사해 주세요";
+    };
+  })();
+</script>
+<a class="btn alt" id="ios" href="https://apps.apple.com/kr/app/id6851186276">App Store에서 받기</a>
+<p>Android용은 준비하고 있어요.</p>
+<script>
+  (function () {
+    var ua = navigator.userAgent || "";
+    var ios = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+    var a = document.getElementById(/Android/i.test(ua) ? "play" : ios ? "ios" : "");
+    if (a && !window.hasInvite) location.replace(a.href);
+  })();
+</script>
 </body>
 </html>

@@ -52,6 +52,30 @@ SCRIPT = """<script>
   })();
 </script>"""
 
+# apps.json 에 "invite": true 인 앱. 주소의 # 뒤에 초대가 있으면 스토어로 바로 보내지 않고 안내를 보여 준다.
+# 초대에는 기록을 여는 열쇠가 있어 어디로도 보내거나 저장하지 않는다.
+INVITE = """<style>.btn[hidden]{{display:none!important}}</style>
+<section id="invite" hidden>
+<p><b>함께 돌보기 초대를 받았어요</b><br>앱을 설치한 뒤 이 링크를 다시 열어 주세요.</p>
+<a class="btn" id="open" href="#">앱에서 열기</a>
+<a class="btn alt" id="copy" href="#">초대 링크 복사하기</a>
+<p>앱이 열리지 않으면 링크를 복사해서 앱의 함께 돌보기에 붙여 넣어 주세요.</p>
+</section>
+<script>
+  if (/^#[0-9a-f]{{64}}\\.[\\w-]{{24}}\\.[\\w-]{{43}}$/.test(location.hash)) (function () {{
+    window.hasInvite = true;
+    var $ = function (id) {{ return document.getElementById(id); }}, ua = navigator.userAgent || "";
+    $("invite").hidden = false;
+    if (/Android/i.test(ua)) $("open").href = "intent://" + location.host + location.pathname + location.search + location.hash + "#Intent;scheme=https;package={android};end";
+    else $("open").hidden = true;
+    $("copy").onclick = function (e) {{
+      e.preventDefault();
+      var t = document.createElement("textarea"); t.value = location.href; document.body.appendChild(t); t.select(); t.setSelectionRange(0, 9999);
+      var ok = document.execCommand("copy"); t.remove(); $("copy").textContent = ok ? "복사했어요" : "주소창의 링크를 복사해 주세요";
+    }};
+  }})();
+</script>"""
+
 
 def page(a):
     rows = []
@@ -63,7 +87,10 @@ def page(a):
         rows = ["<p>출시를 준비하고 있어요. 스토어에 올라가면 이 링크에서 바로 받을 수 있어요.</p>"]
     elif len(rows) == 1:
         rows.append(f"<p>{'iPhone' if a['play'] else 'Android'}용은 준비하고 있어요.</p>")
-    body = "\n".join(rows + ([SCRIPT] if a["play"] or a["appstore"] else []))
+    if a.get("invite"):
+        rows.insert(0, INVITE.format(android=a["android"]))
+    script = SCRIPT.replace("if (a)", "if (a && !window.hasInvite)") if a.get("invite") else SCRIPT
+    body = "\n".join(rows + ([script] if a["play"] or a["appstore"] else []))
     return PAGE.format(name=escape(a["name"]), tagline=escape(a["tagline"]), url=f"{SITE}/go/{a['slug']}/", body=body)
 
 
