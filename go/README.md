@@ -43,7 +43,7 @@
 | 그냥 PDF - 광고 없는 PDF 리더 | https://lemondkel.github.io/go/just-pdf/ |
 | 모여라 한판 | https://lemondkel.github.io/go/hanpan/ |
 | 남는콜 | https://lemondkel.github.io/go/namneuncall/ |
-| 고양이 줴줴이야 | https://lemondkel.github.io/go/jwejwe/ |
+| 미미월드 | https://lemondkel.github.io/go/jwejwe/ |
 
 # 딥링크 (앱이 깔려 있으면 앱이 바로 열리게)
 
