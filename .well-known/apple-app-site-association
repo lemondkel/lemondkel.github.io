@@ -163,6 +163,16 @@
       },
       {
         "appIDs": [
+          "X6JYAFTRMY.com.lemondkel.jwejwe"
+        ],
+        "components": [
+          {
+            "/": "/go/jwejwe/*"
+          }
+        ]
+      },
+      {
+        "appIDs": [
           "X6JYAFTRMY.com.lemondkel.alyaksurvive"
         ],
         "components": [
