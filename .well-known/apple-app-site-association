@@ -153,6 +153,16 @@
       },
       {
         "appIDs": [
+          "X6JYAFTRMY.com.lemondkel.namneuncall"
+        ],
+        "components": [
+          {
+            "/": "/go/namneuncall/*"
+          }
+        ]
+      },
+      {
+        "appIDs": [
           "X6JYAFTRMY.com.lemondkel.alyaksurvive"
         ],
         "components": [
