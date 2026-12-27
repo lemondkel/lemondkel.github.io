@@ -1,5 +1,7 @@
 # 앱 설치 링크 (기기별 스토어 자동 이동)
 
+앱스토어 지원 주소로도 쓰는 페이지는 `support`(문의 메일)와 `privacy`(방침 주소)를 넣어요. 그러면 문의 안내가 보이고, 스토어로 자동 이동하지 않아요.
+
 | 앱 | 링크 |
 |---|---|
 | 월드 메모리: 브라질 역사 퍼즐 | https://lemondkel.github.io/go/world-memory-brasil/ |
@@ -41,6 +43,7 @@
 | 그냥 PDF - 광고 없는 PDF 리더 | https://lemondkel.github.io/go/just-pdf/ |
 | 모여라 한판 | https://lemondkel.github.io/go/hanpan/ |
 | 남는콜 | https://lemondkel.github.io/go/namneuncall/ |
+| 고양이 줴줴이야 | https://lemondkel.github.io/go/jwejwe/ |
 
 # 딥링크 (앱이 깔려 있으면 앱이 바로 열리게)
 

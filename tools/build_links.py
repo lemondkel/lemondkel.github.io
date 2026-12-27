@@ -90,7 +90,13 @@ def page(a):
     if a.get("invite"):
         rows.insert(0, INVITE.format(android=a["android"]))
     script = SCRIPT.replace("if (a)", "if (a && !window.hasInvite)") if a.get("invite") else SCRIPT
-    body = "\n".join(rows + ([script] if a["play"] or a["appstore"] else []))
+    if a.get("support"):
+        # 앱스토어 지원 주소로도 쓰는 페이지. 문의 안내를 볼 수 있게 스토어로 자동 이동하지 않는다.
+        script = ""
+        rows.append(f'<p>문의: <a href="mailto:{a["support"]}">{a["support"]}</a></p>')
+        if a.get("privacy"):
+            rows.append(f'<p><a href="{a["privacy"]}">개인정보처리방침</a></p>')
+    body = "\n".join(rows + ([script] if script and (a["play"] or a["appstore"]) else []))
     return PAGE.format(name=escape(a["name"]), tagline=escape(a["tagline"]), url=f"{SITE}/go/{a['slug']}/", body=body)
 
 
