@@ -173,6 +173,36 @@
       },
       {
         "appIDs": [
+          "X6JYAFTRMY.com.lemondkel.malgwapyogyeol"
+        ],
+        "components": [
+          {
+            "/": "/go/malgwapyogyeol/*"
+          }
+        ]
+      },
+      {
+        "appIDs": [
+          "X6JYAFTRMY.com.lemondkel.petmoa"
+        ],
+        "components": [
+          {
+            "/": "/go/petmoa/*"
+          }
+        ]
+      },
+      {
+        "appIDs": [
+          "X6JYAFTRMY.com.lemondkel.mimi"
+        ],
+        "components": [
+          {
+            "/": "/go/mimi/*"
+          }
+        ]
+      },
+      {
+        "appIDs": [
           "X6JYAFTRMY.com.lemondkel.alyaksurvive"
         ],
         "components": [
