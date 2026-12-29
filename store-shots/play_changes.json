@@ -1,0 +1,85 @@
+{
+ "hankan": {
+  "ko-KR": {
+   "shortDescription": "초1부터 고3까지 수학 문제 풀이. 막히면 한 걸음씩 도와주고, 틀린 문제는 숫자를 바꿔 다시 내 줘요"
+  }
+ },
+ "lanekeep": {
+  "ko-KR": {
+   "title": "이다도시 - 3D 도시 건설 경영 타이쿤",
+   "shortDescription": "길을 깔고 가게를 세워 내 도시를 키우는 3D 도시 건설 시뮬레이션. 친구와 연방을 만들어 겨뤄요"
+  }
+ },
+ "vietnam": {
+  "ko-KR": {
+   "title": "월드 메모리: 베트남 역사 퍼즐",
+   "shortDescription": "3매치 퍼즐로 배우는 베트남 역사. 200개 스테이지마다 진짜 이야기와 O/X 퀴즈"
+  },
+  "en-US": {
+   "title": "Vietnam History: Match 3 Quiz",
+   "shortDescription": "Learn Vietnamese history with match-3 puzzles: 200 levels, true stories, quizzes"
+  }
+ },
+ "indonesia": {
+  "id": {
+   "shortDescription": "Belajar sejarah Indonesia lewat puzzle cocok-3: 200 level, cerita nyata, kuis"
+  },
+  "ko-KR": {
+   "title": "월드 메모리: 인도네시아 역사 퍼즐",
+   "shortDescription": "3매치 퍼즐로 배우는 인도네시아 역사. 200개 스테이지마다 진짜 이야기와 O/X 퀴즈"
+  },
+  "en-US": {
+   "title": "Indonesia History: Match 3",
+   "shortDescription": "Learn Indonesian history with match-3 puzzles: 200 levels, true stories, quizzes"
+  }
+ },
+ "nyang": {
+  "ko-KR": {
+   "shortDescription": "고양이 체중·증상·예방접종 기록을 가족과 함께. 사진으로 묘종 찾기, 40가지 묘종 도감까지"
+  }
+ },
+ "matsu": {
+  "ko-KR": {
+   "title": "맞수 - 기업 비교, 재무제표 분석",
+   "shortDescription": "한국·미국 상장사 4,250곳의 매출·이익·빚을 지표 54개로 나란히 비교하는 기업 분석 앱"
+  }
+ },
+ "wifesunny": {
+  "ko-KR": {
+   "shortDescription": "결혼기념일·생일 알림부터 사과와 칭찬 한마디까지. 아내 마음을 날씨로 살피는 부부 앱"
+  }
+ },
+ "aipick": {
+  "ko-KR": {
+   "title": "AI 뭐쓰지: 할 일별 AI 추천·비교",
+   "shortDescription": "메일, 회의록, 번역, 그림은 어떤 AI가 좋을까? 골라 주고 프롬프트까지 써 줘요. 구독료 점검도 한곳에서"
+  }
+ },
+ "promptmart": {
+  "ko-KR": {
+   "shortDescription": "회의록·보고서·자소서·메일에 바로 쓰는 프롬프트 120개. 할 일을 말하면 빈칸까지 채워 줘요"
+  }
+ },
+ "natneunbeop": {
+  "ko-KR": {
+   "shortDescription": "감기처럼 흔한 병 65가지의 회복 방법과 예방법을 증상으로 찾아 읽는 건강 백과사전"
+  }
+ },
+ "nomi": {
+  "ko-KR": {
+   "title": "노미 - 내 폰을 먹고 크는 3D 펫 키우기",
+   "shortDescription": "내가 쓰는 앱이 밥이 되는 3D 펫 키우기. 방을 꾸미고 옷을 입히며 음식 도감을 채워요"
+  }
+ },
+ "buildupse": {
+  "ko-KR": {
+   "shortDescription": "요구공학·설계·테스트·DevOps·보안까지 108강. 확인 문제와 모의고사로 익히는 소프트웨어공학"
+  }
+ },
+ "gaindeal": {
+  "ko-KR": {
+   "title": "득근딜 - 프로틴·단백질 보충제 가격비교",
+   "shortDescription": "프로틴·헬스 보충제를 단백질 1g당 가격으로 비교해요. 배송비와 세금까지 더해 계산해요"
+  }
+ }
+}
