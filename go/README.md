@@ -40,7 +40,7 @@
 | 타란수첩 | https://lemondkel.github.io/go/taransucheop/ |
 | 득근딜 | https://lemondkel.github.io/go/gaindeal/ |
 | 그냥 압축 - 광고 없는 압축 앱 | https://lemondkel.github.io/go/just-zip/ |
-| 그냥 PDF - 광고 없는 PDF 리더 | https://lemondkel.github.io/go/just-pdf/ |
+| 그냥 PDF - PDF 읽기, 합치기, 변환 | https://lemondkel.github.io/go/just-pdf/ |
 | 모여라 한판 | https://lemondkel.github.io/go/hanpan/ |
 | 남는콜 | https://lemondkel.github.io/go/namneuncall/ |
 | 미미월드 | https://lemondkel.github.io/go/jwejwe/ |
