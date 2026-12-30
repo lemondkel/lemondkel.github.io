@@ -4,6 +4,7 @@
 - .well-known/assetlinks.json              Android App Links (sha256 이 있는 앱만)
 - .well-known/apple-app-site-association   iOS Universal Links (ios 번들이 있는 앱만)
 - go/<slug>/index.html                     managed: true 인 앱의 링크 페이지 (lang 으로 언어, only 로 한쪽 스토어 전용)
+- sitemap.xml                              검색 엔진용 주소 목록
 
 paths 를 안 적으면 그 앱의 링크는 /go/<slug>/ 아래만 연결된다.
 """
@@ -26,16 +27,17 @@ PAGE = """<!doctype html>
 <meta property="og:description" content="{tagline}">
 <meta property="og:url" content="{url}">
 <meta property="og:type" content="website">
-<style>
+{card}<style>
   body{{margin:0;font-family:-apple-system,system-ui,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;background:#f4f5f7;color:#191f28;
        min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;box-sizing:border-box;word-break:keep-all}}
   h1{{font-size:1.35rem;margin:0 0 6px}} p{{color:#4e5968;margin:0 0 24px}}
   a.btn{{display:block;width:260px;margin:8px auto;padding:14px 0;border-radius:12px;background:#3182f6;color:#fff;font-weight:700;text-decoration:none}}
   a.btn.alt{{background:#fff;color:#191f28;border:1px solid #d1d6db}}
+  .card{{width:100%;max-width:560px;height:auto;border-radius:16px;margin-bottom:24px}}
 </style>
 </head>
 <body>
-<h1>{name}</h1>
+{img}<h1>{name}</h1>
 <p>{tagline}</p>
 {body}
 </body>
@@ -77,6 +79,23 @@ INVITE = """<style>.btn[hidden]{{display:none!important}}</style>
 </script>"""
 
 
+# go/<slug>/og.jpg (1200x630) 가 있으면 링크를 공유했을 때 그 그림이 보인다.
+CARD = """<meta property="og:image" content="{url}og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+"""
+
+
+def sitemap():
+    """검색 엔진에 알려 줄 주소. 출시 전인 앱의 링크 페이지는 뺀다."""
+    urls = [f"{SITE}/", f"{SITE}/taranmoa/"]
+    urls += [f"{SITE}/go/{p.parent.name}/" for p in sorted((ROOT / "go").glob("*/index.html"))
+             if "play.google.com" in (t := p.read_text(encoding="utf-8")) or "apps.apple.com" in t]
+    return ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+            + "".join(f"<url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n")
+
+
 # 버튼 글. apps.json 의 "lang" 으로 고른다(없으면 ko).
 TEXT = {
     "ko": {"play": "Google Play에서 받기", "ios": "App Store에서 받기", "soon": "출시를 준비하고 있어요. 스토어에 올라가면 이 링크에서 바로 받을 수 있어요.",
@@ -112,7 +131,11 @@ def page(a):
         if a.get("privacy"):
             rows.append(f'<p><a href="{a["privacy"]}">개인정보처리방침</a></p>')
     body = "\n".join(rows + ([script] if script and (a["play"] or a["appstore"]) else []))
-    return PAGE.format(lang=a.get("lang", "ko"), name=escape(a["name"]), tagline=escape(a["tagline"]), url=f"{SITE}/go/{a['slug']}/", body=body)
+    url = f"{SITE}/go/{a['slug']}/"
+    og = (ROOT / "go" / a["slug"] / "og.jpg").exists()
+    return PAGE.format(lang=a.get("lang", "ko"), name=escape(a["name"]), tagline=escape(a["tagline"]), url=url, body=body,
+                       card=CARD.format(url=url) if og else "",
+                       img='<img class="card" src="og.jpg" alt="" width="1200" height="630">\n' if og else "")
 
 
 def dump(path, data):
@@ -138,6 +161,7 @@ def main():
             d = ROOT / "go" / a["slug"]
             d.mkdir(parents=True, exist_ok=True)
             (d / "index.html").write_text(page(a), encoding="utf-8")
+    (ROOT / "sitemap.xml").write_text(sitemap(), encoding="utf-8")
 
 
 if __name__ == "__main__":
