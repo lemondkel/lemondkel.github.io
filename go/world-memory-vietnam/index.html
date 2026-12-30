@@ -1,12 +1,12 @@
 <!doctype html>
-<html lang="ko">
+<html lang="vi">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>월드 메모리: 베트남의 기억</title>
-<meta name="description" content="3매치 퍼즐로 배우는 베트남사">
-<meta property="og:title" content="월드 메모리: 베트남의 기억">
-<meta property="og:description" content="3매치 퍼즐로 배우는 베트남사">
+<title>Lịch Sử Việt Nam</title>
+<meta name="description" content="Học lịch sử Việt Nam qua trò chơi ghép 3">
+<meta property="og:title" content="Lịch Sử Việt Nam">
+<meta property="og:description" content="Học lịch sử Việt Nam qua trò chơi ghép 3">
 <meta property="og:url" content="https://lemondkel.github.io/go/world-memory-vietnam/">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://lemondkel.github.io/go/world-memory-vietnam/og.jpg">
@@ -15,7 +15,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <style>
   body{margin:0;font-family:-apple-system,system-ui,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;background:#f4f5f7;color:#191f28;
-       min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;box-sizing:border-box}
+       min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;box-sizing:border-box;word-break:keep-all}
   h1{font-size:1.35rem;margin:0 0 6px} p{color:#4e5968;margin:0 0 24px}
   a.btn{display:block;width:260px;margin:8px auto;padding:14px 0;border-radius:12px;background:#3182f6;color:#fff;font-weight:700;text-decoration:none}
   a.btn.alt{background:#fff;color:#191f28;border:1px solid #d1d6db}
@@ -24,17 +24,16 @@
 </head>
 <body>
 <img class="card" src="og.jpg" alt="" width="1200" height="630">
-<h1>월드 메모리: 베트남의 기억</h1>
-<p>3매치 퍼즐로 배우는 베트남사</p>
-<a class="btn" id="play" href="https://play.google.com/store/apps/details?id=com.lemondkel.worldmemory.vietnam">Google Play에서 받기</a>
-<a class="btn alt" id="ios" href="https://apps.apple.com/kr/app/id6840832569">App Store에서 받기</a>
+<h1>Lịch Sử Việt Nam</h1>
+<p>Học lịch sử Việt Nam qua trò chơi ghép 3</p>
+<a class="btn" id="play" href="https://play.google.com/store/apps/details?id=com.lemondkel.worldmemory.vietnam">Tải trên Google Play</a>
+<a class="btn alt" id="ios" href="https://apps.apple.com/vn/app/id6840832569">Tải về trên App Store</a>
 <script>
-  // One link for every phone: Android goes to Google Play, iPhone/iPad to the App Store.
   (function () {
     var ua = navigator.userAgent || "";
     var ios = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
-    if (/Android/i.test(ua)) location.replace(document.getElementById("play").href);
-    else if (ios) location.replace(document.getElementById("ios").href);
+    var a = document.getElementById(/Android/i.test(ua) ? "play" : ios ? "ios" : "");
+    if (a) location.replace(a.href);
   })();
 </script>
 </body>
