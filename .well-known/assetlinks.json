@@ -157,6 +157,8 @@
       "namespace": "android_app",
       "package_name": "com.lemondkel.justzip",
       "sha256_cert_fingerprints": [
+        "2A:63:50:71:8F:78:AE:64:A8:3E:BA:D2:F1:90:8C:42:83:BF:53:41:7C:CD:00:F1:4C:DA:B0:42:99:D3:2C:D5",
+        "EB:41:6F:3A:EC:33:37:8C:B3:76:AA:75:84:07:64:60:2F:29:B8:3C:9C:85:CF:83:D5:DA:91:04:11:6B:20:AC",
         "37:58:1D:A2:32:0B:D2:ED:76:5A:6C:39:18:6B:11:2D:CD:01:8C:E1:D4:C4:09:22:7B:AA:37:6D:A5:A8:5E:D5"
       ]
     }
@@ -170,6 +172,76 @@
       "package_name": "com.lemondkel.justpdf",
       "sha256_cert_fingerprints": [
         "40:12:46:9F:73:F0:31:6E:DA:55:D9:35:35:52:05:FC:1A:1B:18:3D:51:85:6C:17:E1:A1:F4:4F:4E:20:19:92"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.lemondkel.namneuncall",
+      "sha256_cert_fingerprints": [
+        "EA:28:AC:7A:36:67:A8:16:45:48:E9:52:65:34:E5:05:92:18:41:76:2E:9C:AD:FB:9B:B6:A5:85:1A:3C:3A:8B",
+        "4E:EA:CF:A6:EA:2F:72:5A:3B:13:73:86:1C:A7:8E:D1:52:FE:34:D1:BB:10:2E:51:4D:5E:84:EC:0A:7D:53:93",
+        "4D:68:C5:45:98:4D:C7:C0:E2:69:2D:9B:D2:B4:5F:55:E4:B8:46:B8:01:C3:E8:16:AB:95:A0:AB:9A:1A:B1:94"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.lemondkel.jwejwe",
+      "sha256_cert_fingerprints": [
+        "DD:EB:E6:79:C2:E6:B3:55:7B:9B:D6:34:F4:0E:AD:11:12:C1:2B:6E:89:88:72:E0:99:98:45:29:F1:B0:65:FF",
+        "07:74:E4:D6:9F:BE:88:AA:99:C0:FA:A7:83:22:7E:C0:24:EE:1D:19:AC:69:B4:B2:B2:D7:01:56:8C:22:44:15",
+        "61:D5:26:36:67:45:B4:C3:06:B8:6D:65:BF:6B:A0:73:44:F0:51:D2:B0:6E:06:5D:AF:BD:1B:9A:CE:01:2B:26"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.lemondkel.malgwapyogyeol",
+      "sha256_cert_fingerprints": [
+        "BB:0F:DF:51:75:1E:75:3C:5F:D8:3B:C3:A2:1B:35:68:4F:57:58:ED:F4:86:27:95:14:AA:18:32:76:88:20:7A",
+        "6B:30:56:5D:E4:33:B2:BF:FC:5A:72:F5:82:4A:2D:5A:19:B1:EC:02:3B:68:FE:02:09:4C:BE:A7:38:10:24:45",
+        "10:07:C4:6D:1A:19:D6:AE:20:F8:13:BD:38:CB:FF:ED:B4:DA:20:2A:76:6A:AB:C9:DE:84:46:04:4E:C9:16:E6"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.lemondkel.petmoa",
+      "sha256_cert_fingerprints": [
+        "1E:9C:76:B1:52:6B:D4:04:F7:0C:82:C5:59:A1:2A:05:1D:19:B9:7E:ED:8C:AB:0D:40:A1:D1:52:A7:36:59:BB",
+        "D8:59:0C:79:9A:35:61:62:17:2F:A5:49:E9:D1:9F:30:31:FE:FB:0C:BB:20:1F:4E:0A:69:B1:31:E8:43:5B:8C",
+        "ED:02:6E:06:2E:17:22:A4:56:6D:75:C7:D6:04:C2:DD:A0:DF:6C:27:9E:04:40:C2:69:EA:DF:1B:84:FB:38:81"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.lemondkel.mimi",
+      "sha256_cert_fingerprints": [
+        "2E:16:04:37:92:3F:8D:5E:70:CF:38:39:83:44:D7:76:CC:B2:B9:C1:E4:DC:82:F7:C2:BD:AC:02:ED:DC:F9:53",
+        "41:92:B1:86:20:6F:AF:E8:A8:B1:B5:2A:24:69:DB:33:C9:56:E6:E6:FB:FC:D9:DA:94:3B:C5:E5:E7:D4:EF:03",
+        "C7:F5:BA:AE:07:D8:5A:58:AE:CA:E1:4C:25:AE:47:05:48:61:DD:91:31:7E:41:58:3A:37:AE:0E:16:1B:51:DC"
       ]
     }
   },
