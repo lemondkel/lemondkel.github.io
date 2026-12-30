@@ -19,7 +19,7 @@
     {"slug": "just-pdf", "managed": true, "name": "그냥 PDF - PDF 읽기, 합치기, 변환", "tagline": "광고 없이 PDF를 보고, 줄이고, 다른 형식으로 저장해요", "android": "com.lemondkel.justpdf", "ios": "com.lemondkel.justpdf", "sha256": ["40:12:46:9F:73:F0:31:6E:DA:55:D9:35:35:52:05:FC:1A:1B:18:3D:51:85:6C:17:E1:A1:F4:4F:4E:20:19:92"], "play": true, "appstore": 6851146806},
     {"slug": "hanpan", "managed": true, "name": "모여라 한판", "tagline": "친구를 초대해 같이 즐기는 미니게임 모음", "android": "com.lemondkel.hanpan", "ios": "com.lemondkel.hanpan", "sha256": [], "play": false, "appstore": null},
     {"slug": "namneuncall", "managed": true, "name": "남는콜", "tagline": "배달·운전 수입에서 비용을 빼고 실제로 남는 돈을 보여 줘요", "android": "com.lemondkel.namneuncall", "ios": "com.lemondkel.namneuncall", "sha256": [], "play": false, "appstore": null},
-    {"slug": "jwejwe", "managed": true, "name": "미미월드", "tagline": "걸으며 만나는 고양이 AR 게임", "android": "com.lemondkel.jwejwe", "ios": "com.lemondkel.jwejwe", "sha256": [], "play": false, "appstore": null,
+    {"slug": "jwejwe", "managed": true, "name": "미미월드", "tagline": "걸으며 만나는 고양이 AR 게임", "android": "com.lemondkel.jwejwe", "ios": "com.lemondkel.jwejwe", "sha256": [], "play": false, "appstore": 6852715658,
       "support": "gkwkdlawoa@gmail.com", "privacy": "https://lemondkel.github.io/world-memory-privacy/jwejwe/privacy.html"},
     {"slug": "malgwapyogyeol", "managed": true, "name": "말과 표결", "tagline": "우리 동네 의원이 무엇을 묻고 어떤 답을 들었는지 보여 줘요", "android": "com.lemondkel.malgwapyogyeol", "ios": "com.lemondkel.malgwapyogyeol", "sha256": [], "play": false, "appstore": null},
     {"slug": "petmoa", "managed": true, "name": "멍냥모아", "tagline": "반려동물 쇼핑몰 값을 한곳에서 비교해요", "android": "com.lemondkel.petmoa", "ios": "com.lemondkel.petmoa", "sha256": [], "play": false, "appstore": null},
