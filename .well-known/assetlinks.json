@@ -193,6 +193,20 @@
     ],
     "target": {
       "namespace": "android_app",
+      "package_name": "com.lemondkel.petmoa",
+      "sha256_cert_fingerprints": [
+        "1E:9C:76:B1:52:6B:D4:04:F7:0C:82:C5:59:A1:2A:05:1D:19:B9:7E:ED:8C:AB:0D:40:A1:D1:52:A7:36:59:BB",
+        "D8:59:0C:79:9A:35:61:62:17:2F:A5:49:E9:D1:9F:30:31:FE:FB:0C:BB:20:1F:4E:0A:69:B1:31:E8:43:5B:8C",
+        "ED:02:6E:06:2E:17:22:A4:56:6D:75:C7:D6:04:C2:DD:A0:DF:6C:27:9E:04:40:C2:69:EA:DF:1B:84:FB:38:81"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
       "package_name": "com.lemondkel.mimi",
       "sha256_cert_fingerprints": [
         "2E:16:04:37:92:3F:8D:5E:70:CF:38:39:83:44:D7:76:CC:B2:B9:C1:E4:DC:82:F7:C2:BD:AC:02:ED:DC:F9:53",
