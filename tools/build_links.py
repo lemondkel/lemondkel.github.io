@@ -3,7 +3,7 @@
 
 - .well-known/assetlinks.json              Android App Links (sha256 이 있는 앱만)
 - .well-known/apple-app-site-association   iOS Universal Links (ios 번들이 있는 앱만)
-- go/<slug>/index.html                     managed: true 인 앱의 링크 페이지
+- go/<slug>/index.html                     managed: true 인 앱의 링크 페이지 (lang 으로 언어, only 로 한쪽 스토어 전용)
 
 paths 를 안 적으면 그 앱의 링크는 /go/<slug>/ 아래만 연결된다.
 """
@@ -16,7 +16,7 @@ SITE = "https://lemondkel.github.io"
 CFG = json.loads((ROOT / "tools/apps.json").read_text(encoding="utf-8"))
 
 PAGE = """<!doctype html>
-<html lang="ko">
+<html lang="{lang}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -77,16 +77,30 @@ INVITE = """<style>.btn[hidden]{{display:none!important}}</style>
 </script>"""
 
 
+# 버튼 글. apps.json 의 "lang" 으로 고른다(없으면 ko).
+TEXT = {
+    "ko": {"play": "Google Play에서 받기", "ios": "App Store에서 받기", "soon": "출시를 준비하고 있어요. 스토어에 올라가면 이 링크에서 바로 받을 수 있어요.",
+           "other": "{os}용은 준비하고 있어요.", "only": "지금은 {os}에서 쓸 수 있어요."},
+    "id": {"play": "Dapatkan di Google Play", "ios": "Unduh di App Store", "soon": "Segera hadir.", "other": "Versi {os} segera hadir.", "only": "Saat ini tersedia di {os}."},
+    "vi": {"play": "Tải trên Google Play", "ios": "Tải về trên App Store", "soon": "Sắp ra mắt.", "other": "Phiên bản {os} sắp ra mắt.", "only": "Hiện có trên {os}."},
+    "pt-BR": {"play": "Disponível no Google Play", "ios": "Baixar na App Store", "soon": "Em breve.", "other": "Versão para {os} em breve.", "only": "Disponível para {os}."},
+}
+
+
 def page(a):
+    t = TEXT[a.get("lang", "ko")]
     rows = []
     if a["play"]:
-        rows.append(f'<a class="btn" id="play" href="https://play.google.com/store/apps/details?id={a["android"]}">Google Play에서 받기</a>')
+        rows.append(f'<a class="btn" id="play" href="https://play.google.com/store/apps/details?id={a["android"]}">{t["play"]}</a>')
     if a["appstore"]:
-        rows.append(f'<a class="btn alt" id="ios" href="https://apps.apple.com/kr/app/id{a["appstore"]}">App Store에서 받기</a>')
+        # 나라 코드를 넣지 않는다. 보는 사람 나라의 스토어로 간다.
+        rows.append(f'<a class="btn alt" id="ios" href="https://apps.apple.com/app/id{a["appstore"]}">{t["ios"]}</a>')
     if not rows:
-        rows = ["<p>출시를 준비하고 있어요. 스토어에 올라가면 이 링크에서 바로 받을 수 있어요.</p>"]
+        rows = [f"<p>{t['soon']}</p>"]
     elif len(rows) == 1:
-        rows.append(f"<p>{'iPhone' if a['play'] else 'Android'}용은 준비하고 있어요.</p>")
+        # "only": 한쪽 스토어에만 내는 앱. 다른 쪽을 준비한다고 말하지 않는다.
+        rows.append("<p>" + (t["only"].format(os="Android" if a["play"] else "iPhone") if a.get("only")
+                             else t["other"].format(os="iPhone" if a["play"] else "Android")) + "</p>")
     if a.get("invite"):
         rows.insert(0, INVITE.format(android=a["android"]))
     script = SCRIPT.replace("if (a)", "if (a && !window.hasInvite)") if a.get("invite") else SCRIPT
@@ -97,7 +111,7 @@ def page(a):
         if a.get("privacy"):
             rows.append(f'<p><a href="{a["privacy"]}">개인정보처리방침</a></p>')
     body = "\n".join(rows + ([script] if script and (a["play"] or a["appstore"]) else []))
-    return PAGE.format(name=escape(a["name"]), tagline=escape(a["tagline"]), url=f"{SITE}/go/{a['slug']}/", body=body)
+    return PAGE.format(lang=a.get("lang", "ko"), name=escape(a["name"]), tagline=escape(a["tagline"]), url=f"{SITE}/go/{a['slug']}/", body=body)
 
 
 def dump(path, data):
