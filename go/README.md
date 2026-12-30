@@ -4,9 +4,9 @@
 
 | 앱 | 링크 |
 |---|---|
-| 월드 메모리: 브라질 역사 퍼즐 | https://lemondkel.github.io/go/world-memory-brasil/ |
-| 월드 메모리: 누산타라의 기억 | https://lemondkel.github.io/go/world-memory-indonesia/ |
-| 월드 메모리: 베트남의 기억 | https://lemondkel.github.io/go/world-memory-vietnam/ |
+| História do Brasil (포르투갈어 페이지) | https://lemondkel.github.io/go/world-memory-brasil/ |
+| Sejarah Indonesia (인도네시아어 페이지) | https://lemondkel.github.io/go/world-memory-indonesia/ |
+| Lịch Sử Việt Nam (베트남어 페이지) | https://lemondkel.github.io/go/world-memory-vietnam/ |
 | Dice Royale | https://lemondkel.github.io/go/dice-royale/ |
 | Yellow Tape City: 재즈힙합 비트 | https://lemondkel.github.io/go/yellow-tape-city/ |
 | 알약으로 살아남기 | https://lemondkel.github.io/go/alyak-survive/ |
@@ -18,7 +18,7 @@
 | 프라이어 - 선행연구 찾기 | https://lemondkel.github.io/go/prior/ |
 | Monster World - 몬스터 클랜 | https://lemondkel.github.io/go/monster-world/ |
 | 이다도시 | https://lemondkel.github.io/go/idadosi/ |
-| 가리고 - 서류 사진 가림 (Android만) | https://lemondkel.github.io/go/garigo/ |
+| 가리고 - 서류 사진 가림 | https://lemondkel.github.io/go/garigo/ |
 | 프롬프트 편의점: AI 프롬프트 추천 | https://lemondkel.github.io/go/prompt-mart/ |
 | 타란모아 - 타란튤라 샵 가격 모아보기 | https://lemondkel.github.io/taranmoa/ |
 
@@ -47,6 +47,8 @@
 | 말과 표결 | https://lemondkel.github.io/go/malgwapyogyeol/ |
 | 멍냥모아 | https://lemondkel.github.io/go/petmoa/ |
 | 미미의 달빛 낚시 | https://lemondkel.github.io/go/mimi/ |
+| 밍쭁의 지뢰찾기 (Android만) | https://lemondkel.github.io/go/spidermine/ |
+| 품앗이 (Android만) | https://lemondkel.github.io/go/pumasi/ |
 
 # 딥링크 (앱이 깔려 있으면 앱이 바로 열리게)
 
