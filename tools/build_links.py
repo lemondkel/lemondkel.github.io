@@ -93,8 +93,9 @@ def page(a):
     if a["play"]:
         rows.append(f'<a class="btn" id="play" href="https://play.google.com/store/apps/details?id={a["android"]}">{t["play"]}</a>')
     if a["appstore"]:
-        # 나라 코드를 넣지 않는다. 보는 사람 나라의 스토어로 간다.
-        rows.append(f'<a class="btn alt" id="ios" href="https://apps.apple.com/app/id{a["appstore"]}">{t["ios"]}</a>')
+        # 나라 코드가 없으면 웹에서 미국 스토어로 열려, 그 나라에서만 파는 앱은 "찾을 수 없음"이 된다. 페이지 언어의 나라로 보낸다.
+        store = {"ko": "kr", "id": "id", "vi": "vn", "pt-BR": "br"}[a.get("lang", "ko")]
+        rows.append(f'<a class="btn alt" id="ios" href="https://apps.apple.com/{store}/app/id{a["appstore"]}">{t["ios"]}</a>')
     if not rows:
         rows = [f"<p>{t['soon']}</p>"]
     elif len(rows) == 1:
