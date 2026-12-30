@@ -193,6 +193,20 @@
     ],
     "target": {
       "namespace": "android_app",
+      "package_name": "com.lemondkel.mimi",
+      "sha256_cert_fingerprints": [
+        "2E:16:04:37:92:3F:8D:5E:70:CF:38:39:83:44:D7:76:CC:B2:B9:C1:E4:DC:82:F7:C2:BD:AC:02:ED:DC:F9:53",
+        "41:92:B1:86:20:6F:AF:E8:A8:B1:B5:2A:24:69:DB:33:C9:56:E6:E6:FB:FC:D9:DA:94:3B:C5:E5:E7:D4:EF:03",
+        "C7:F5:BA:AE:07:D8:5A:58:AE:CA:E1:4C:25:AE:47:05:48:61:DD:91:31:7E:41:58:3A:37:AE:0E:16:1B:51:DC"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
       "package_name": "com.lemonfree.herbnote",
       "sha256_cert_fingerprints": [
         "11:C2:10:6C:7C:1E:AF:EF:93:58:1D:14:06:45:AE:F1:59:F4:B7:97:8A:8B:9E:AF:A0:4B:01:F4:6C:2C:93:70"
