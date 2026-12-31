@@ -213,6 +213,16 @@
       },
       {
         "appIDs": [
+          "X6JYAFTRMY.com.lemondkel.nuganatdak"
+        ],
+        "components": [
+          {
+            "/": "/go/nuganatdak/*"
+          }
+        ]
+      },
+      {
+        "appIDs": [
           "X6JYAFTRMY.com.lemondkel.alyaksurvive"
         ],
         "components": [
