@@ -50,6 +50,7 @@
 | 밍쭁의 지뢰찾기 (Android만) | https://lemondkel.github.io/go/spidermine/ |
 | 품앗이 (Android만) | https://lemondkel.github.io/go/pumasi/ |
 | 토끼모아 | https://lemondkel.github.io/go/tokkimoa/ |
+| 누가 낳았닭 | https://lemondkel.github.io/go/nuganatdak/ |
 
 # 딥링크 (앱이 깔려 있으면 앱이 바로 열리게)
 
