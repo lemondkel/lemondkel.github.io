@@ -51,6 +51,7 @@
 | 품앗이 (Android만) | https://lemondkel.github.io/go/pumasi/ |
 | 토끼모아 | https://lemondkel.github.io/go/tokkimoa/ |
 | 누가 낳았닭 | https://lemondkel.github.io/go/nuganatdak/ |
+| 꾸리 - 여행 계획, 일정 짜기, 동선 (Android만) | https://lemondkel.github.io/go/kkuri/ |
 
 # 딥링크 (앱이 깔려 있으면 앱이 바로 열리게)
 
