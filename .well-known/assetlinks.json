@@ -181,6 +181,18 @@
     ],
     "target": {
       "namespace": "android_app",
+      "package_name": "com.lemondkel.hanpan",
+      "sha256_cert_fingerprints": [
+        "D2:9A:74:FA:8A:B1:9E:94:08:1E:57:98:8A:C1:A1:6E:31:EC:D1:A3:8C:EF:B6:EC:8C:06:31:B2:E5:FD:54:6E"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
       "package_name": "com.lemondkel.namneuncall",
       "sha256_cert_fingerprints": [
         "EA:28:AC:7A:36:67:A8:16:45:48:E9:52:65:34:E5:05:92:18:41:76:2E:9C:AD:FB:9B:B6:A5:85:1A:3C:3A:8B",
